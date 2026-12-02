@@ -1,0 +1,14 @@
+[
+  {
+    "id": "ktk-101",
+    "nama": "Andi Pratama",
+    "email": "andi@example.com",
+    "kategori": "Teman"
+  },
+  {
+    "id": "ktk-102",
+    "nama": "Dinda Putri",
+    "email": "dinda@example.com",
+    "kategori": "Kampus"
+  }
+]

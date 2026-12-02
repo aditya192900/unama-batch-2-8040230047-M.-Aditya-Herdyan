@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pendaftaran Workshop Kampus - Web Dasar</title>
+</head>
+<body>
+
+  <header>
+    <h1>Workshop Web Dasar</h1>
+    <p>Pelatihan intensif HTML, CSS, dan praktik membangun halaman web untuk mahasiswa UNAMA Jambi.</p>
+  </header>
+
+  <nav>
+    <p>
+      <a href="#jadwal">Jadwal</a> | 
+      <a href="#media">Media</a> | 
+      <a href="#pendaftaran">Pendaftaran</a>
+    </p>
+  </nav>
+
+  <main>
+    <!-- Bagian Jadwal Workshop -->
+    <section id="jadwal">
+      <h2>Jadwal Sesi Workshop</h2>
+      <table border="1" cellpadding="8" cellspacing="0">
+        <caption>Susunan Acara Workshop Web Dasar</caption>
+        <thead>
+          <tr>
+            <th>Waktu</th>
+            <th>Materi Sesi</th>
+            <th>Keterangan</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>09.00 - 10.00</td>
+            <td>HTML</td>
+            <td>Struktur dasar dokumen, tag semantik, tabel, dan formulir</td>
+          </tr>
+          <tr>
+            <td>10.00 - 11.00</td>
+            <td>CSS</td>
+            <td>Pengaturan warna, tipografi, box model, dan tata letak</td>
+          </tr>
+          <tr>
+            <td>11.00 - 12.00</td>
+            <td>Praktik</td>
+            <td>Studi kasus pembuatan halaman profil dan form pendaftaran</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <hr>
+
+    <!-- Bagian Media Audio & Video -->
+    <section id="media">
+      <h2>Media Pengenalan Workshop</h2>
+      
+      <p><strong>Sambutan Singkat (Audio):</strong></p>
+      <audio controls>
+        <source src="assets/audio.mp3" type="audio/mpeg">
+        Browser Anda tidak mendukung pemutar audio.
+      </audio>
+
+      <p><strong>Cuplikan Materi (Video):</strong></p>
+      <video width="360" controls>
+        <source src="assets/video.mp4" type="video/mp4">
+        Browser Anda tidak mendukung pemutar video.
+      </video>
+    </section>
+
+    <hr>
+
+    <!-- Bagian Form Pendaftaran -->
+    <section id="pendaftaran">
+      <h2>Formulir Pendaftaran</h2>
+      <form action="terima-kasih.html" method="GET">
+        <p>
+          <label for="nama">Nama Lengkap:</label><br>
+          <input type="text" id="nama" name="nama" placeholder="Contoh: Muhammad Aditya Herdyan" required>
+        </p>
+
+        <p>
+          <label for="email">Alamat Email:</label><br>
+          <input type="email" id="email" name="email" placeholder="Contoh: adit@example.com" required>
+        </p>
+
+        <p>
+          <label for="kelas">Pilihan Kelas:</label><br>
+          <select id="kelas" name="kelas" required>
+            <option value="">-- Pilih Kelas Workshop --</option>
+            <option value="pagi-a">Kelas Pagi A (Lab 1)</option>
+            <option value="pagi-b">Kelas Pagi B (Lab 2)</option>
+            <option value="siang">Kelas Siang (Aula)</option>
+          </select>
+        </p>
+
+        <p>
+          <span>Tipe Peserta:</span><br>
+          <input type="radio" id="mahasiswa" name="tipe_peserta" value="Mahasiswa" required>
+          <label for="mahasiswa">Mahasiswa</label><br>
+
+          <input type="radio" id="umum" name="tipe_peserta" value="Umum">
+          <label for="umum">Umum</label>
+        </p>
+
+        <p>
+          <input type="checkbox" id="persetujuan" name="persetujuan" value="setuju" required>
+          <label for="persetujuan">Saya menyetujui syarat dan ketentuan mengikuti workshop.</label>
+        </p>
+
+        <p>
+          <button type="submit">Daftar Sekarang</button>
+        </p>
+      </form>
+    </section>
+  </main>
+
+  <hr>
+
+  <footer>
+    <p>&copy; 2026 Panitia Workshop Web Dasar - Sistem Informasi UNAMA Jambi</p>
+  </footer>
+
+</body>
+</html>

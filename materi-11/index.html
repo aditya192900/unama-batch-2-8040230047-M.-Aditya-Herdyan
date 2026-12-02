@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Checklist Workshop - Muhammad Aditya Herdyan</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <main class="container">
+    <section class="card">
+      <header class="card-header">
+        <h1>Checklist Workshop</h1>
+        <p class="subtitle">Catat perlengkapan dan persiapan sebelum acara dimulai.</p>
+      </header>
+
+      <form id="form-checklist" class="form-row" novalidate>
+        <input
+          type="text"
+          id="input-judul"
+          placeholder="Contoh: Siapkan laptop"
+          aria-label="Judul item persiapan"
+          autocomplete="off"
+        >
+        <button type="submit" class="btn-tambah">Tambah</button>
+      </form>
+      <p id="pesan-error" class="error-text" hidden>Judul item tidak boleh kosong.</p>
+
+      <p id="pesan-kosong" class="empty-state">
+        Belum ada item persiapan. Tambahkan tugas di atas.
+      </p>
+
+      <ul id="daftar-checklist" class="checklist"></ul>
+
+      <footer class="card-footer">
+        <span id="jumlah-aktif" class="counter">0 item aktif</span>
+      </footer>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

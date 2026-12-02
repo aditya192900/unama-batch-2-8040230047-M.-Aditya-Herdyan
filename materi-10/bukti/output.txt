@@ -1,0 +1,58 @@
+﻿=== UJI 1: node pengguna.js 1 ===
+--- Demo Callback ---
+1. Mulai proses sinkron
+2. Baris setelah setTimeout langsung jalan lebih dulu
+3. Callback setTimeout dieksekusi setelah 200ms
+
+--- Demo Promise ---
+Resolve: Data demo Promise berhasil dimuat.
+Finally: Demo Promise selesai.
+
+--- Pencarian Pengguna ---
+Memuat pengguna 1...
+Nama: Andi Pratama
+Email: andi@example.com
+Pencarian selesai.
+
+=== UJI 2: node pengguna.js 9999 ===
+--- Demo Callback ---
+1. Mulai proses sinkron
+2. Baris setelah setTimeout langsung jalan lebih dulu
+3. Callback setTimeout dieksekusi setelah 200ms
+
+--- Demo Promise ---
+Resolve: Data demo Promise berhasil dimuat.
+Finally: Demo Promise selesai.
+
+--- Pencarian Pengguna ---
+Memuat pengguna 9999...
+Pengguna tidak ditemukan.
+Pencarian selesai.
+
+=== UJI 3: node pengguna.js abc ===
+--- Demo Callback ---
+1. Mulai proses sinkron
+2. Baris setelah setTimeout langsung jalan lebih dulu
+3. Callback setTimeout dieksekusi setelah 200ms
+
+--- Demo Promise ---
+Resolve: Data demo Promise berhasil dimuat.
+Finally: Demo Promise selesai.
+
+--- Pencarian Pengguna ---
+Input tidak valid: "abc" bukan bilangan bulat positif.
+
+=== UJI 4: node pengguna.js 1 --offline ===
+--- Demo Callback ---
+1. Mulai proses sinkron
+2. Baris setelah setTimeout langsung jalan lebih dulu
+3. Callback setTimeout dieksekusi setelah 200ms
+
+--- Demo Promise ---
+Resolve: Data demo Promise berhasil dimuat.
+Finally: Demo Promise selesai.
+
+--- Pencarian Pengguna ---
+Memuat pengguna 1...
+Gangguan request: Gagal terhubung ke server (simulasi mode offline).
+Pencarian selesai.

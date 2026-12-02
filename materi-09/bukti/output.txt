@@ -1,0 +1,25 @@
+﻿--- Uji Validasi Kode Buku ---
+Validasi BK-001: true
+Validasi ABC: false
+Error pembuatan instance: Kode buku "ABC" tidak valid (harus berformat BK-001).
+
+--- Ringkasan Koleksi (Polimorfisme) ---
+BK-001 | Pemrograman Web Modern | Batas: 7 hari | Status: Tersedia
+BK-002 | Struktur Data & Algoritma | Batas: 7 hari | Status: Tersedia
+BK-003 | Panduan Praktis React | Batas: 3 hari | Status: Tersedia
+
+--- Uji Pengembalian Buku yang Belum Dipinjam ---
+[BK-001] Ditolak: "Pemrograman Web Modern" belum dipinjam (masih tersedia).
+
+--- Uji Peminjaman Ganda ---
+[BK-001] Peminjaman "Pemrograman Web Modern" berhasil (maksimal 7 hari).
+[BK-001] Ditolak: "Pemrograman Web Modern" sedang dipinjam.
+[BK-003] Peminjaman "Panduan Praktis React" berhasil (maksimal 3 hari).
+
+--- Uji Pengembalian lalu Pinjam Ulang ---
+[BK-001] Pengembalian "Pemrograman Web Modern" berhasil.
+[BK-001] Peminjaman "Pemrograman Web Modern" berhasil (maksimal 7 hari).
+
+--- Uji Referensi Prototype ---
+buku1.pinjam === buku2.pinjam: true
+buku1.pinjam === Buku.prototype.pinjam: true

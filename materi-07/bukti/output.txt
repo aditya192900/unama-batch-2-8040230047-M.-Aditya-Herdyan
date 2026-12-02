@@ -1,0 +1,28 @@
+﻿STRUK KANTIN
+Roti x2      Rp40.000
+Susu x1      Rp15.000
+Subtotal     Rp55.000
+Diskon       Rp5.500
+Total        Rp49.500
+
+--- Skenario 2: Nonanggota dengan keranjang sama ---
+STRUK KANTIN
+Roti x2      Rp40.000
+Susu x1      Rp15.000
+Subtotal     Rp55.000
+Diskon       Rp0
+Total        Rp55.000
+
+--- Skenario 3: Hapus Susu (menggunakan splice) ---
+STRUK KANTIN
+Roti x2      Rp40.000
+Subtotal     Rp40.000
+Diskon       Rp0
+Total        Rp40.000
+
+--- Skenario 4: Uji input tidak valid (kosong, abc, 0, -1, 1.5) ---
+Input "" ditolak: kuantitas tidak boleh kosong.
+Input "abc" ditolak: bukan angka valid.
+Input "0" ditolak: kuantitas harus lebih dari 0.
+Input "-1" ditolak: kuantitas harus lebih dari 0.
+Input "1.5" ditolak: kuantitas tidak boleh pecahan.

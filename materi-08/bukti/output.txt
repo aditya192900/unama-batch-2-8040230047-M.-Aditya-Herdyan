@@ -1,0 +1,10 @@
+﻿Sesi A - 2 tiket dipesan. Sisa 3.
+Sesi B - Sisa 3.
+Sesi A - Pemesanan 4 tiket ditolak. Sisa 3.
+
+--- Uji Input Tidak Valid (0 dan 1.5) ---
+Sesi A - Pemesanan 0 tiket ditolak (harus bilangan bulat positif). Sisa 3.
+Sesi A - Pemesanan 1.5 tiket ditolak (harus bilangan bulat positif). Sisa 3.
+
+--- Demo Hoisting ---
+Hoisting - declaration berhasil; expression menghasilkan ReferenceError.

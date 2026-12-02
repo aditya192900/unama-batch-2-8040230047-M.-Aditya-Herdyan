@@ -1,0 +1,14 @@
+{
+  "name": "materi-06-form-tema",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "start": "tailwindcss -i ./src/input.css -o ./src/output.css --watch",
+    "build": "tailwindcss -i ./src/input.css -o ./src/output.css"
+  },
+  "devDependencies": {
+    "@tailwindcss/cli": "^4.0.0",
+    "@tailwindcss/forms": "^0.5.10",
+    "tailwindcss": "^4.0.0"
+  }
+}
